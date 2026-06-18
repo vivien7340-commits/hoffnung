@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detektiv Suche - Mission gegen Fake News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigationsleiste -->
+    <nav class="navbar" id="navbar">
+        <button class="nav-home" onclick="location.reload()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            Startseite
+        </button>
+        <img src="logo.png" alt="Logo Detektiv Suche" class="nav-logo">
+    </nav>
+
+    <!-- Header / Hero - JETZT MIT .png ENDUNG FÜR DAS NEUE BILD -->
+    <header class="hero" id="hero">
+        <!-- Das von der KI erstellte Bild muss "header-bg.png" heißen -->
+        <img src="header-bg.png" alt="Detective in Akten" class="hero-bg" onerror="this.style.display='none'">
+        <div class="hero-content">
+            <h1>MISSION: FAKE NEWS</h1>
+            <h2>Die Akten der Wahrheit</h2>
+            <p>Willkommen im Hauptquartier! Wir jagen Desinformation. Untersuche Beweise interaktiv und lerne, wie Lügen im Netz funktionieren und wie du dich schützt.</p>
+        </div>
+    </header>
+
+    <div class="main-container" id="main-container">
+        
+        <!-- NEUER ABSCHNITT: Definition & Gefahren -->
+        <section class="definition-section" id="definition-section">
+            <div class="def-box">
+                <div class="def-text">
+                    <h3>Was sind "Fake News" überhaupt?</h3>
+                    <p><b>Fake News (Desinformation)</b> sind gezielt erfundene oder manipulierte Nachrichten. Sie tarnen sich als echter Journalismus, sollen aber in Wirklichkeit täuschen, politische Stimmung machen oder durch reißerische Klicks Geld einbringen.</p>
+                    <p class="warning-text">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c45b4c" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                        <b>Die Gefahr:</b> Sie verbreiten sich oft 6-mal schneller als die Wahrheit, schüren gezielt Ängste in Krisenzeiten und spalten die Gesellschaft.
+                    </p>
+                </div>
+                <div class="def-graphic">
+                    <!-- Eine kleine abstrakte Einbau-SVG für den Cozy Look -->
+                    <svg viewBox="0 0 100 100" width="120" height="120">
+                        <path d="M10,80 L40,30 L60,50 L90,20" fill="none" stroke="#2c251d" stroke-width="4" stroke-dasharray="5,5" />
+                        <circle cx="90" cy="20" r="6" fill="#c45b4c" />
+                        <text x="50" y="80" font-family="sans-serif" font-size="12" fill="#555" transform="rotate(-15 50 80)">Falsche Fakten</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Info: Warum dieser Test? (Die bekannten 3 Spalten) -->
+        <section class="why-important" id="why-important">
+            <h3 class="section-title">Dein Training: Wie dir diese Seite hilft</h3>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#688a70" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    <h4>Manipulation Erkennen</h4>
+                    <p>Lerne, wie Algorithmen, Bots und emotionale Wörter dich manipulieren wollen – und reagiere schlauer als andere.</p>
+                </div>
+                <div class="feature-card">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#c45b4c" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    <h4>Sicherheit Gewinnen</h4>
+                    <p>Arbeite wie Profi-Faktenchecker (z.B. Correctiv) und schütze dein Umfeld vor Lügen.</p>
+                </div>
+                <div class="feature-card">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    <h4>Fakten vs. Meinung</h4>
+                    <p>Entwickle Medienkompetenz und finde heraus, ob eine Nachricht Fakt oder Stimmungsmache ist.</p>
+                </div>
+            </div>
+            
+            <div style="text-align:center; margin-top: 40px; margin-bottom: 20px;">
+                <button id="start-btn" class="btn-primary" style="font-size: 1.3rem; padding: 15px 40px;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 8px;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    Fallakte prüfen & Quiz starten
+                </button>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section class="quiz-section hidden" id="quiz-section">
+            <div class="akte-header">
+                <button id="prev-btn" class="btn-icon hidden" title="Vorherige Akte">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                </button>
+                <span id="akte-number" class="akte-num">Akte 1/4</span>
+                <span id="akte-title">Der emotionale Köder</span>
+            </div>
+            
+            <div class="akte-content">
+                <div id="nova-dialog" class="dialog-box">Nova: "Schau dir diesen Post an..."</div>
+                <div id="evidence-container" class="evidence-box"></div>
+                <p id="question-text" class="question">Was fällt dir auf?</p>
+                <div id="interaction-container" class="options"></div>
+
+                <div id="learning-block" class="learning-card hidden">
+                    <h4 id="learning-title">Lern-Fazit</h4>
+                    <p id="learning-text">Hier steht, was wir gelernt haben.</p>
+                    <button id="next-btn" class="btn-primary highlight-btn">
+                        Nächste Akte
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-left:5px;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Print / Result Section -->
+    <section class="result-section hidden" id="result-section">
+        <div class="result-hero-bg">
+            <div class="certificate-box box-print">
+                <img src="outro-nova.png" alt="Detective Nova freut sich" class="result-img" onerror="this.style.display='none'">
+                <div class="certificate-content">
+                    <h2 class="title-gold">HERZLICHEN GLÜCKWUNSCH!</h2>
+                    <h3>Du bist nun zertifizierter Meister-Detektiv!</h3>
+                    <p>Du hast bewiesen, dass du dich im Netz nicht mehr so leicht austricksen lässt. Du kennst die Methoden der Täter und bist vorbereitet.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="checklist-container box-print">
+            <h3>📝 Deine Meister-Checkliste fürs Internet</h3>
+            <p>Lade dir diese Checkliste herunter, um bei zukünftigen Nachrichten immer sicher zu sein:</p>
+            
+            <ul class="final-checklist">
+                <li><span class="check-icon">✔</span><div><b>1. Quelle prüfen:</b> Wer ist der Autor? Gibt es ein verlässliches Impressum?</div></li>
+                <li><span class="check-icon">✔</span><div><b>2. Auszeit bei Emotionen:</b> Macht der Text extrem wütend oder ängstlich? → Nichts teilen! Erst recherchieren.</div></li>
+                <li><span class="check-icon">✔</span><div><b>3. Bild-Rückwärtssuche:</b> (Google Lens / TinEye) nutzen, um herauszufinden, ob ein Bild alt ist.</div></li>
+                <li><span class="check-icon">✔</span><div><b>4. Fakten-Check-Portale:</b> Bei Unsicherheit Profis wie <i>Correctiv.org</i> oder <i>Mimikama.org</i> aufsuchen.</div></li>
+                <li><span class="check-icon">✔</span><div><b>5. KI-Fehler entlarven:</b> Auf verschwommene Hintergründe oder asymmetrische Fehler (z.B. 6 Finger) auf Fotos achten.</div></li>
+            </ul>
+
+            <div class="action-buttons no-print">
+                <button onclick="window.print()" class="btn-pdf">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    Checkliste als PDF speichern
+                </button>
+                <button onclick="location.reload()" class="btn-primary">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                    Zurück zum Start
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
